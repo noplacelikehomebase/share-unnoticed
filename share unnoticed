@@ -1,0 +1,66 @@
+2025-10-18T19:39:38Z info: Deployment: 3906157b-d89b-4358-89af-3ef1dc9339de
+2025-10-18T19:39:38Z info: Build: 35cb03ee-134c-463c-85f2-5e7e9bb0b81e
+2025-10-18T19:39:38Z info: Connecting to builder
+2025-10-18T19:39:38Z info: Deployment: 3906157b-d89b-4358-89af-3ef1dc9339de
+2025-10-18T19:39:38Z info: Build: 35cb03ee-134c-463c-85f2-5e7e9bb0b81e
+2025-10-18T19:39:38Z info: Connecting to builder
+2025-10-18T19:39:40Z info: Builder connected
+2025-10-18T19:39:41Z info: Installing packages
+2025-10-18T19:39:41Z info: Starting Build
+
+> rest-express@1.0.0 build
+> vite build && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist
+
+
+vite v5.4.20 building for production...
+
+transforming...
+
+Browserslist: browsers data (caniuse-lite) is 12 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+
+✓ 1721 modules transformed.
+
+rendering chunks...
+
+computing gzip size...
+
+../dist/public/index.html                   1.30 kB │ gzip:   0.62 kB
+
+../dist/public/assets/index-Bx4he06s.css   73.22 kB │ gzip:  11.95 kB
+
+../dist/public/assets/index-jr60d1tR.js   351.89 kB │ gzip: 111.87 kB
+
+✓ built in 5.42s
+
+
+  dist/index.js  11.0kb
+
+⚡ Done in 4ms
+
+npm notice
+npm notice New major version of npm available! 10.8.2 -> 11.6.2
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.6.2
+npm notice To update run: npm install -g npm@11.6.2
+npm notice
+
+2025-10-18T19:39:51Z info: Pushing pid1 binary layer...
+2025-10-18T19:39:52Z info: Pushing Repl layer...
+2025-10-18T19:39:52Z info: Pushing hosting layer...
+2025-10-18T19:39:52Z info: Created hosting layer
+2025-10-18T19:39:53Z info: Created pid1 binary layer
+2025-10-18T19:40:07Z info: Created Repl layer
+2025-10-18T19:40:09Z info: Pushed image manifest
+2025-10-18T19:40:10Z info: Pushed soci index manifest
+2025-10-18T19:40:13Z info: Creating Autoscale service
+starting up user application
+7:41:27 PM [express] serving on port 5000
+forwarding local port 5000 to external port 80 (mapped as 1104)
+> rest-express@1.0.0 start
+> NODE_ENV=production node dist/index.js
+2025-10-18T19:41:36Z info: Waiting for service to be ready
+2025-10-18T19:41:38Z info: Deployment successful
